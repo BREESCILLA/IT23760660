@@ -1,0 +1,23 @@
+{
+  "name": "tamil-transliteration-test-suite",
+  "version": "1.0.0",
+  "description": "Automated end-to-end test suite for validating Tamil transliteration conversion on the Changathi Tamil translator web application",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:watch": "playwright test --ui",
+    "test:debug": "playwright test --debug"
+  },
+  "keywords": [
+    "tamil",
+    "transliteration",
+    "playwright",
+    "testing",
+    "e2e"
+  ],
+  "author": "IT23581652",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.58.0"
+  }
+}
